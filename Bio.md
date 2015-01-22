@@ -1,7 +1,7 @@
 # Bridget Smith
 
 ## Background Information:
-I am a student, wife, mother and artist living in Spokane, Washington.  I am currently a student at Eastern Washington University studying Visual Communication Design.
+I am a wife, mother, student and artist living in Spokane, Washington.  I am currently a student at Eastern Washington University studying Visual Communication Design.
 
 ## Education:
 In 1995 I graduated from the University of Iowa with a BA in Art and Religion.  In January of 2015 I returned to school at EWU to pursue another BA in VCD.
